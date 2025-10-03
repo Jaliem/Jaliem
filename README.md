@@ -17,8 +17,8 @@
 
 I'm a passionate full-stack developer with a love for creating impactful digital solutions. Currently studying at **Bina Nusantara University**, I combine technical expertise with creative problem-solving to build modern, user-centered applications.
 
-- 🎓 Software Laboratory Assistant teaching Machine Learning, Data Structures, and HCI
-- 🏆 2nd Place Winner at GarudaHacks 2024 (Education and Equality Track)
+- 🎓 Software Laboratory Assistant teaching Machine Learning, Data Structures, and NLP
+- 🏆 2nd Place Winner at GarudaHacks 2025 (Education and Equality Track)
 - 💼 Web Development Division at HIMTI Binus University
 - 🌱 Always learning and exploring new technologies
 - 💡 Ready for new opportunities and collaborations
@@ -43,7 +43,6 @@ I'm a passionate full-stack developer with a love for creating impactful digital
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
 
 ### Backend Development
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
@@ -90,7 +89,7 @@ I'm a passionate full-stack developer with a love for creating impactful digital
 - Completed web development training program focusing on Next.js and responsive design
 
 ### 🏆 GarudaHacks
-**2nd Place Winner - Education and Equality Track** | *2024*
+**2nd Place Winner - Education and Equality Track** | *2025*
 - Developed EduArena, an innovative educational platform
 - Applied full-stack development skills to create a comprehensive solution
 - Presented project to industry judges, securing recognition for innovation and impact
